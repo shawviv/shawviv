@@ -18,11 +18,7 @@ AI and Cloud Evangelist :technologist:.
 
 
 #### 🌱 Things I am currently working on: 
-- Artificial Intelligence programme from [Oxford Uni](https://www.conted.ox.ac.uk/courses/artificial-intelligence-cloud-and-edge-implementations)  
-- Learning Datascience in length on daily basis
-- Preparing for Google Cloud Architect certification
-- Preparing for Azure Cloud Architect certification
-- Need to work on GCP MLOps and Azure Edge AI
+- Artificial Intelligence programme from [Oxford Uni](https://www.conted.ox.ac.uk/courses/artificial-intelligence-cloud-and-edge-implementations) 
 
 
 #### :computer: Tech Stack: 
