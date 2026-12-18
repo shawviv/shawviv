@@ -1,5 +1,5 @@
-<!-- Header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:12406B,100:1F7A8C&height=220&section=header&text=Vivek%20Shaw&fontSize=62&fontColor=E8F1F8&fontAlignY=36&desc=Enterprise%20Architect%20%E2%80%94%20AI%20%26%20Cloud%20Strategy&descSize=18&descAlignY=58&descAlign=50" width="100%" alt="Vivek Shaw, Enterprise Architect, AI and Cloud Strategy" />
+<!-- Header banner 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:12406B,100:1F7A8C&height=220&section=header&text=Vivek%20Shaw&fontSize=62&fontColor=E8F1F8&fontAlignY=36&desc=Enterprise%20Architect%20%E2%80%94%20AI%20%26%20Cloud%20Strategy&descSize=18&descAlignY=58&descAlign=50" width="100%" alt="Vivek Shaw, Enterprise Architect, AI and Cloud Strategy" /> -->
 
 <div align="center">
 
